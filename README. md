@@ -1,0 +1,42 @@
+
+# Retail Sales Data Analysis Project
+
+## Project Overview
+This project focuses on analyzing retail sales data to identify sales trends, customer purchasing patterns, product performance, and business insights.
+
+## Tools Used
+- Microsoft Excel
+- Microsoft Power BI
+- Microsoft Access
+- SQL
+
+## Dataset Description
+The dataset contains retail transaction records, including:
+- Transaction ID
+- Date
+- Customer ID
+- Gender
+- Age
+- Product Category
+- Quantity
+- Price per Unit
+- Total Amount
+
+## Project Objectives
+- Analyze total revenue and transactions.
+- Identify the best-performing product categories.
+- Examine customer purchasing patterns.
+- Analyze sales performance.
+- Present insights through data visualization.
+
+## Project Status
+- [x] Dataset uploaded to GitHub.
+- [ ] Data cleaning and preparation.
+- [ ] SQL analysis.
+- [ ] Power BI dashboard.
+- [ ] Final project insights.
+
+## Author
+**Cajetan Mary Ugochi**
+
+Aspiring Data Analyst | Excel | SQL | Power BI | Microsoft Access
